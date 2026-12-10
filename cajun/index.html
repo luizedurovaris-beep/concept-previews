@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<script>document.documentElement.classList.add('js')</script>
+<title>Cajun Market Donut Company | Lafayette, LA</title>
+<meta name="description" content="Classic donuts, kolaches, Cajun stuffed breads, king cakes and specialty coffees in Lafayette since 2014.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Work+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--c:#c8202f;--c2:#fbf1ee;--bg:#ffffff;--fg:#1d1d1f;--card:#fbf1ee}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Work Sans',system-ui,sans-serif;background:var(--bg);color:var(--fg);line-height:1.65;font-size:17px}
+h1,h2,h3{font-family:'Fraunces',serif;line-height:1.15;font-weight:700}
+a{color:inherit}img{max-width:100%;display:block}
+.aviso{background:#111;color:#ddd;font-size:12.5px;text-align:center;padding:7px 14px}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid color-mix(in srgb,var(--fg) 8%,transparent)}
+.nav{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 22px;gap:16px}
+.logo{font-family:'Fraunces',serif;font-size:1.45rem;font-weight:700;text-decoration:none;color:var(--c)}
+.nav nav{display:flex;gap:26px;font-size:.95rem}.nav nav a{text-decoration:none;opacity:.8}.nav nav a:hover{opacity:1;color:var(--c)}
+.btn{display:inline-block;background:var(--c);color:#fff;text-decoration:none;padding:13px 26px;border-radius:999px;font-weight:600;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px color-mix(in srgb,var(--c) 35%,transparent)}
+.btn.alt{background:transparent;border:2px solid #fff}
+.hero{position:relative;min-height:min(88vh,780px);display:grid;place-items:center;text-align:center;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:zoom 18s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.6))}
+.hero .in{position:relative;z-index:2;max-width:820px;padding:30px 22px}
+.hero .tag{text-transform:uppercase;letter-spacing:.22em;font-size:.8rem;opacity:.9}
+.hero h1{font-size:clamp(2.6rem,7vw,5rem);margin:14px 0 18px}
+.hero p{font-size:1.2rem;opacity:.95;margin-bottom:30px}
+.hero .bts{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+section{padding:90px 22px}.wrap{max-width:1180px;margin:auto}
+.tit{text-align:center;margin-bottom:46px}.tit small{color:var(--c);text-transform:uppercase;letter-spacing:.2em;font-weight:600;font-size:.8rem}
+.tit h2{font-size:clamp(2rem,4vw,2.9rem);margin-top:8px}
+.sobre{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.sobre img{border-radius:22px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.sobre p{margin-bottom:16px;font-size:1.06rem;opacity:.88}
+.dests{display:flex;gap:30px;margin-top:26px;flex-wrap:wrap}.dest strong{display:block;font-family:'Fraunces',serif;font-size:2rem;color:var(--c)}.dest span{font-size:.9rem;opacity:.7}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.card{background:var(--card);border-radius:18px;padding:30px;transition:transform .25s}.card:hover{transform:translateY(-4px)}
+.card h3{font-size:1.3rem;margin-bottom:10px}.card p{opacity:.8;font-size:.98rem}.preco{display:inline-block;margin-top:14px;font-weight:700;color:var(--c)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;transition:transform .3s}.gal img:hover{transform:scale(1.03)}
+.gal img:nth-child(1){grid-column:span 2;grid-row:span 2;aspect-ratio:auto;height:100%}
+.faixa{background:var(--c);color:#fff;text-align:center}.faixa h2{font-size:clamp(2rem,4vw,2.8rem);margin-bottom:14px}.faixa p{opacity:.9;margin-bottom:26px}
+.faixa .btn{background:#fff;color:var(--c)}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.info ul{list-style:none}.info li{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px dashed color-mix(in srgb,var(--fg) 18%,transparent)}
+.info iframe{width:100%;height:100%;min-height:340px;border:0;border-radius:18px}
+.contato p{margin:8px 0}.contato a{color:var(--c);font-weight:600;text-decoration:none}
+footer{padding:40px 22px;text-align:center;font-size:.9rem;opacity:.75}footer .redes{display:flex;gap:20px;justify-content:center;margin-bottom:12px}
+.fixo{display:none}
+.js .rev{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.js .rev.on{opacity:1;transform:none}
+@media(max-width:860px){.nav nav,.nav .btn{display:none}.aviso{font-size:11px}.sobre,.info{grid-template-columns:1fr}.gal{grid-template-columns:repeat(2,1fr)}section{padding:64px 18px}
+.fixo{display:flex;position:fixed;bottom:14px;left:14px;right:14px;z-index:30;gap:10px}.fixo a{flex:1;text-align:center}body{padding-bottom:76px}}
+</style></head><body>
+<div class="aviso">Concept preview designed for Cajun Market Donut Company by Eduardo, web designer. Not the official website. Photos and details are from Cajun Market Donut Company's public pages.</div>
+<header><div class="nav"><a class="logo" href="#">Cajun Market Donut Company</a>
+<nav><a href="#sobre">About</a><a href="#servicos">Things get spiced up in the mornings</a><a href="#galeria">Gallery</a><a href="#visite">Visit</a></nav>
+<a class="btn" href="tel:3375044242">Call the shop</a></div></header>
+<section class="hero"><img src="img/f11.jpg" alt=""><div class="in">
+<div class="tag">Cajun donut shop · Lafayette, LA</div>
+<h1>Donuts with a Cajun twist</h1><p>Classic donuts, kolaches, Cajun stuffed breads, king cakes and specialty coffees in Lafayette since 2014.</p>
+<div class="bts"><a class="btn" href="tel:3375044242">Call the shop</a><a class="btn alt" href="#servicos">See the menu</a></div></div></section>
+<section id="sobre"><div class="wrap sobre rev"><div><div class="tit" style="text-align:left;margin-bottom:22px"><small>Our story</small><h2>Mardi Gras all year long</h2></div>
+<p>Cajun Market Donut Company burst onto the scene in March 2014 with fresh ideas and tons of Cajun flavor.</p><p>You&#x27;ll find every classic you&#x27;d expect, plus kolaches, stuffed breads and king cakes made fresh daily from January through Mardi Gras.</p><div class="dests"><div class="dest"><strong>2014</strong><span>since</span></div><div class="dest"><strong>Daily</strong><span>king cakes in season</span></div><div class="dest"><strong>UL</strong><span>campus location</span></div></div></div>
+<img src="img/f01.jpg" alt=""></div></section>
+<section id="servicos" style="background:color-mix(in srgb,var(--c2) 45%,var(--bg))"><div class="wrap"><div class="tit rev"><small>The menu</small><h2>Things get spiced up in the mornings</h2></div>
+<div class="cards rev"><article class="card"><h3>Donuts</h3><p>Glazed, filled and specialty, made fresh.</p></article><article class="card"><h3>Kolaches</h3><p>Pig-in-a-blanket to you Yankees.</p></article><article class="card"><h3>Cajun stuffed breads</h3><p>Hearty and full of flavor.</p></article><article class="card"><h3>King cakes</h3><p>Daily in season, by order year-round.</p></article><article class="card"><h3>Coffee &amp; refreshers</h3><p>Specialty coffees, iced drinks and refreshers.</p></article><article class="card"><h3>Party orders</h3><p>Great for birthdays and holidays.</p></article></div></div></section>
+<section id="galeria"><div class="wrap"><div class="tit rev"><small>Gallery</small><h2>Fresh this morning</h2></div><div class="gal rev"><img src="img/f04.jpg" alt="Cajun Market Donut Company" loading="lazy"><img src="img/f02.jpg" alt="Cajun Market Donut Company" loading="lazy"><img src="img/f03.jpg" alt="Cajun Market Donut Company" loading="lazy"><img src="img/f09.jpg" alt="Cajun Market Donut Company" loading="lazy"></div></div></section>
+<section class="faixa"><div class="wrap rev"><h2>Dare to try our Cajun flavor</h2><p>Visit us on Pinhook Road or inside the UL Lafayette bookstore.</p><a class="btn" href="tel:3375044242">Call the shop</a></div></section>
+<section id="visite"><div class="wrap info rev"><div class="contato"><div class="tit" style="text-align:left;margin-bottom:20px"><small>Visit us</small><h2>Hours &amp; location</h2></div>
+<ul><li><span>Pinhook Rd</span><span>1812 W Pinhook Rd</span></li><li><span>Campus</span><span>UL Lafayette Bookstore</span></li><li><span>King cakes</span><span>24h advance order</span></li></ul><p style="margin-top:22px">1812 W Pinhook Rd, Lafayette, LA 70508</p>
+<p><a href="tel:3375044242">337-504-4242</a></p><p><a href="mailto:Cajunmarketdonutco@gmail.com">Cajunmarketdonutco@gmail.com</a></p></div>
+<iframe loading="lazy" src="https://www.google.com/maps?q=1812%20W%20Pinhook%20Rd%2C%20Lafayette%2C%20LA%2070508&output=embed" title="Map"></iframe></div></section>
+<footer><div class="redes"><a href="https://instagram.com/cajunmarketdonuts" target="_blank" rel="noopener">Instagram</a></div>© Cajun Market Donut Company · Lafayette, LA<br><small>Concept preview designed for Cajun Market Donut Company by Eduardo, web designer. Not the official website. Photos and details are from Cajun Market Donut Company's public pages.</small></footer>
+<div class="fixo"><a class="btn" href="tel:3375044242">Call</a><a class="btn" href="tel:3375044242">Call</a></div>
+<script>const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('on')),{threshold:.15});document.querySelectorAll('.rev').forEach(el=>io.observe(el));</script>
+</body></html>
