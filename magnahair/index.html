@@ -3,6 +3,7 @@
 <head>
 <meta name="robots" content="noindex">
 <meta charset="utf-8">
+<meta name="theme-color" content="#fbf6f2">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Magna Hair — Cabelo, unhas e beleza</title>
 <meta name="description" content="Magna Hair: corte, cor, mechas, unhas e estética com hora marcada em Ribeirão Preto.">
@@ -111,6 +112,24 @@
     #hero{height:210vh}
   }
   @media (prefers-reduced-motion:reduce){.surge{opacity:1;transform:none;transition:none}}
+</style>
+
+<style id="tema-claro">
+  :root{--bg:#fbf6f2;--bg2:#ffffff;--ouro:#b77b6b;--ouro2:#9c5f51;--txt:#3b2a2e;--cinza:#8c7874;--couro:#efcfc9}
+  header.solido{background:rgba(251,246,242,.9);box-shadow:0 1px 0 #eddcd5}
+  #palco{background:radial-gradient(ellipse 60% 55% at 50% 55%,#f4dcd4 0%,#f9ece6 55%,var(--bg) 100%)}
+  .brilho{background:radial-gradient(rgba(232,180,170,.55),transparent 65%)}
+  #lado-esq p,.dupla p,.info p{color:#6e5a57}
+  .bt:hover,.bt.cheio{color:#fff}
+  .bt.cheio:hover{background:var(--ouro2)}
+  #cartao{background:rgba(255,255,255,.85);border-color:#eddcd5;box-shadow:0 20px 50px rgba(150,100,90,.15)}
+  #cartao img{filter:drop-shadow(0 10px 18px rgba(150,100,90,.3))}
+  #frase h2{color:#3b2a2e;text-shadow:0 6px 30px rgba(255,255,255,.95)}
+  .serv{border-color:#f0e0d9;box-shadow:0 12px 40px rgba(150,100,90,.08)}
+  .serv::before{opacity:.5}
+  .faixa{border-color:#eddcd5}
+  .agenda{background:linear-gradient(var(--bg),#f6e6df 60%,var(--bg))}
+  footer{color:#a08e8a;border-color:#eddcd5}
 </style>
 </head>
 <body>
@@ -252,7 +271,7 @@
       }
       c.el.style.opacity = o;
       c.el.style.transform = `translate(calc(-50% + ${x}px), calc(-50% + ${y + bob}px)) scale(${s}) rotate(${r}deg)`;
-      c.el.style.filter = `blur(${blur.toFixed(1)}px) drop-shadow(0 25px 35px rgba(0,0,0,.55))`;
+      c.el.style.filter = `blur(${blur.toFixed(1)}px) drop-shadow(0 25px 35px rgba(150,100,90,.28))`;
       c.el.style.zIndex = c.heroi ? 3 : Math.round(c.z * 10);
     });
 
