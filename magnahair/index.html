@@ -104,7 +104,16 @@
   @media (max-width:760px){
     nav{display:none}
     .dupla{grid-template-columns:1fr;gap:40px}
-    #lado-esq{left:6vw;right:6vw;top:13%;transform:none;text-align:center;max-width:none}
+    #lado-esq{left:6vw;right:6vw;top:11%;transform:none;text-align:center;max-width:none}
+    #lado-esq h1{font-size:clamp(2rem,10vw,2.6rem);margin-bottom:12px}
+    #lado-esq p{font-size:.92rem}
+    .botoes{flex-wrap:nowrap;gap:8px}
+    .botoes .bt{padding:12px 16px;font-size:.68rem;letter-spacing:.12em;white-space:nowrap}
+    .rolar{display:none}
+    header{padding-left:5vw;padding-right:5vw}
+    .logo{font-size:.82rem;letter-spacing:.12em}
+    header .bt{padding:9px 14px;font-size:.62rem;letter-spacing:.12em}
+    #lado-esq p{max-width:100%}
     #lado-esq p{margin:0 auto 22px}
     .botoes{justify-content:center}
     #cartao{display:none}
@@ -248,22 +257,27 @@
     atual += (alvo - atual) * .09;                      // scroll amanteigado
     const p = atual, W = innerWidth, H = innerHeight, vm = Math.min(W, H);
     const celular = W < 760;
+    // celular: o objeto principal fica abaixo dos botões, do tamanho do espaço livre (nada por cima do texto)
+    const baseTxt = esq.offsetTop + esq.offsetHeight;
+    const livre = Math.max(120, H - baseTxt - 28);
+    const larHeroi = celular ? Math.max(60, Math.min(.30 * vm * 1.25, livre * .9 / 2.01)) : 0;
+    const heroY = celular ? (baseTxt + 14 + larHeroi * 2.01 / 2) - H * .55 : 0;
     const ex = sai(lim(p / .55));                       // 0 → 1: explode
     const voo = suave(lim((p - .45) / .55));            // 0 → 1: voa pra câmera
 
     pecas.forEach((c, k) => {
-      const tam = c.t * vm * (celular ? 1.25 : 1);
+      const tam = (c.heroi && celular) ? larHeroi : c.t * vm * (celular ? 1.25 : 1);
       c.el.style.width = tam + 'px';
       const bob = Math.sin(tempo * 1.2 + k) * 6 * (1 - ex);          // flutua parado
       let x, y, s, r, o = 1, blur = 0;
       if (c.heroi) {
-        x = (celular ? 0 : 0); y = celular ? H * .12 : 0;
+        x = 0; y = heroY;
         s = 1 + ex * .15 + voo * 1.6; r = c.r0 + (c.r1 - c.r0) * ex + Math.sin(tempo * .8) * 2 * (1 - ex);
         o = 1 - lim((voo - .2) / .35); blur = voo * 10;
       } else {
         const escTela = celular ? 1.1 : 1;
         const fx = c.x * W * escTela * (1 + voo * (1.2 + c.z)), fy = c.y * H * (1 + voo * (1.2 + c.z));
-        x = fx * ex; y = fy * ex + (celular ? H * .12 * (1 - ex) : 0);
+        x = fx * ex; y = fy * ex + (celular ? heroY * (1 - ex) : 0);
         s = (.15 + .85 * ex) * (1 + voo * (1.5 + c.z * 2.5));
         r = c.r0 + (c.r1 - c.r0) * (ex * .7 + voo * .3) + Math.sin(tempo + k) * 4 * ex;
         o = ex < .02 ? 0 : lim(ex * 3) * (1 - lim((voo - .55 + (1 - c.z) * .2) / .35));
