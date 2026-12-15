@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magna Hair — Cabelo, unhas e beleza</title>
+<meta name="description" content="Magna Hair: corte, cor, mechas, unhas e estética com hora marcada em Ribeirão Preto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#140d0f;--bg2:#1d1317;--ouro:#d7a08f;--ouro2:#f1c6b6;--txt:#f4e9e6;--cinza:#a89a98;--couro:#8a3a52}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+
+  /* topo */
+  header{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;justify-content:space-between;align-items:center;
+         padding:22px 5vw;transition:background .4s,padding .4s}
+  header.solido{background:rgba(20,13,15,.85);backdrop-filter:blur(10px);padding:14px 5vw}
+  .logo{font-family:"Playfair Display",serif;font-weight:800;letter-spacing:.18em;font-size:1.05rem}
+  .logo span{color:var(--ouro)}
+  nav{display:flex;gap:28px;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}
+  nav a{opacity:.75;transition:opacity .2s}
+  nav a:hover{opacity:1;color:var(--ouro2)}
+  .bt{display:inline-block;border:1px solid var(--ouro);color:var(--ouro2);padding:12px 26px;border-radius:999px;
+      font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;transition:all .25s}
+  .bt:hover{background:var(--ouro);color:#120e0b}
+  .bt.cheio{background:var(--ouro);color:#120e0b}
+  .bt.cheio:hover{background:var(--ouro2)}
+
+  /* abertura: site completo + explosão no scroll */
+  #hero{position:relative;height:230vh}
+  #palco{position:sticky;top:0;height:100vh;overflow:hidden;
+         background:radial-gradient(ellipse 60% 55% at 50% 55%,#3a2229 0%,#1a1013 55%,var(--bg) 100%)}
+  .brilho{position:absolute;left:50%;top:55%;width:70vmin;height:70vmin;transform:translate(-50%,-50%);border-radius:50%;
+          background:radial-gradient(rgba(241,180,170,.30),transparent 65%);filter:blur(10px);pointer-events:none}
+  #lado-esq{position:absolute;left:6vw;top:50%;transform:translateY(-45%);max-width:440px;z-index:5;will-change:transform,opacity}
+  #lado-esq h1{font-family:"Playfair Display",serif;font-size:clamp(2.4rem,4.6vw,4.4rem);line-height:1.04;margin-bottom:18px}
+  #lado-esq h1 em{color:var(--ouro2)}
+  #lado-esq p{color:#cfc6bb;margin-bottom:28px;max-width:380px}
+  .botoes{display:flex;gap:12px;flex-wrap:wrap}
+  .pre{color:var(--ouro);letter-spacing:.35em;text-transform:uppercase;font-size:.72rem;margin-bottom:14px}
+  #cartao{position:absolute;right:6vw;top:50%;transform:translateY(-40%);z-index:5;width:220px;padding:18px;border-radius:18px;
+          background:rgba(30,23,18,.75);border:1px solid #3a2e24;backdrop-filter:blur(8px);text-align:center;will-change:transform,opacity}
+  #cartao img{width:110px;margin:0 auto 10px;display:block;filter:drop-shadow(0 10px 20px rgba(0,0,0,.6))}
+  #cartao small{display:block;color:var(--ouro);letter-spacing:.2em;text-transform:uppercase;font-size:.65rem}
+  #cartao b{display:block;font-family:"Playfair Display",serif;font-size:1.3rem;margin:4px 0}
+  #cartao span{color:var(--ouro2);font-size:1.1rem}
+  #pecas{position:absolute;inset:0;pointer-events:none}
+  .peca{position:absolute;left:50%;top:55%;will-change:transform,opacity,filter}
+  #frase{position:absolute;inset:0;display:grid;place-content:center;text-align:center;z-index:6;opacity:0;pointer-events:none}
+  #frase h2{font-family:"Playfair Display",serif;font-size:clamp(3rem,9vw,8rem);line-height:1;text-shadow:0 10px 40px rgba(0,0,0,.8)}
+  .rolar{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);z-index:7;font-size:.68rem;letter-spacing:.3em;
+         text-transform:uppercase;color:var(--cinza);display:flex;flex-direction:column;align-items:center;gap:10px}
+  .rolar i{width:1px;height:40px;background:linear-gradient(var(--ouro),transparent);animation:desce 1.8s infinite}
+  @keyframes desce{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}
+                   51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+  /* seções */
+  section.bloco{padding:130px 6vw;position:relative}
+  .titulo{text-align:center;margin-bottom:70px}
+  .titulo h2{font-family:"Playfair Display",serif;font-size:clamp(2.2rem,5vw,3.6rem)}
+  .linha{width:60px;height:1px;background:var(--ouro);margin:22px auto 0}
+  .surge{opacity:0;transform:translateY(50px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+  .surge.visto{opacity:1;transform:none}
+
+  .servicos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;max-width:1150px;margin:0 auto}
+  .serv{background:var(--bg2);border:1px solid #33242a;border-radius:16px;padding:34px 28px;position:relative;overflow:hidden;
+        transition:transform .35s,border-color .35s}
+  .serv:hover{transform:translateY(-6px);border-color:var(--ouro)}
+  .serv::before{content:"";position:absolute;inset:auto -40% -60% auto;width:220px;height:220px;border-radius:50%;
+               background:radial-gradient(var(--couro),transparent 70%);opacity:.25}
+  .serv h3{font-family:"Playfair Display",serif;font-size:1.5rem;margin-bottom:8px}
+  .serv p{color:var(--cinza);font-size:.95rem}
+  .preco{margin-top:22px;color:var(--ouro2);font-size:1.6rem;font-family:"Playfair Display",serif}
+  .preco small{font-size:.8rem;color:var(--cinza);font-family:Inter}
+
+  .dupla{display:grid;grid-template-columns:1.1fr 1fr;gap:70px;align-items:center;max-width:1150px;margin:0 auto}
+  .foto{border-radius:18px;overflow:hidden;aspect-ratio:4/3;position:relative}
+  .foto img{width:100%;height:120%;object-fit:cover;position:absolute;top:-10%;will-change:transform}
+  .dupla h2{font-family:"Playfair Display",serif;font-size:clamp(2rem,4.5vw,3.2rem);line-height:1.1;margin-bottom:22px}
+  .dupla p{color:#cfc6bb;margin-bottom:16px}
+  .numeros{display:flex;gap:40px;margin-top:30px}
+  .numeros b{display:block;font-family:"Playfair Display",serif;font-size:2.4rem;color:var(--ouro2)}
+  .numeros span{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cinza)}
+
+  .faixa{overflow:hidden;border-block:1px solid #33242a;padding:26px 0;white-space:nowrap}
+  .faixa div{display:inline-block;font-family:"Playfair Display",serif;font-size:clamp(2rem,5vw,3.6rem);color:transparent;
+             -webkit-text-stroke:1px var(--ouro);will-change:transform}
+  .faixa em{font-style:normal;color:var(--ouro);-webkit-text-stroke:0;margin:0 30px}
+
+  .agenda{text-align:center;background:linear-gradient(var(--bg),#22151a 60%,var(--bg))}
+  .agenda h2{font-family:"Playfair Display",serif;font-size:clamp(2.4rem,6vw,4.4rem);margin-bottom:18px}
+  .agenda p{color:var(--cinza);max-width:520px;margin:0 auto 36px}
+  .info{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;max-width:900px;margin:70px auto 0;text-align:center}
+  .info h4{color:var(--ouro);letter-spacing:.25em;text-transform:uppercase;font-size:.75rem;margin-bottom:10px}
+  .info p{color:#d3cabf;margin:0;font-size:.95rem}
+  footer{text-align:center;padding:40px 6vw;color:#6d655d;font-size:.8rem;border-top:1px solid #2a1c21}
+
+  @media (max-width:760px){
+    nav{display:none}
+    .dupla{grid-template-columns:1fr;gap:40px}
+    #lado-esq{left:6vw;right:6vw;top:13%;transform:none;text-align:center;max-width:none}
+    #lado-esq p{margin:0 auto 22px}
+    .botoes{justify-content:center}
+    #cartao{display:none}
+    section.bloco{padding:90px 6vw}
+    #hero{height:210vh}
+  }
+  @media (prefers-reduced-motion:reduce){.surge{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<header id="topo">
+  <a class="logo" href="#">MAGNA<span> HAIR</span></a>
+  <nav><a href="#servicos">Serviços</a><a href="#casa">O salão</a><a href="#agendar">Agendar</a></nav>
+  <a class="bt" href="#agendar">Agendar</a>
+</header>
+
+<div id="hero">
+  <div id="palco">
+    <div class="brilho"></div>
+    <div id="lado-esq">
+      <div class="pre">Salão de beleza · Ribeirão Preto</div>
+      <h1>Sua beleza,<br><em>do seu jeito</em>.</h1>
+      <p>Corte, cor, mechas, unhas e maquiagem num só lugar. Hora marcada, cafezinho e profissionais que entendem o que você quer.</p>
+      <div class="botoes"><a class="bt cheio" href="#agendar">Marcar horário</a><a class="bt" href="#servicos">Ver serviços</a></div>
+    </div>
+    <div id="cartao">
+      <img src="img/escova.webp" alt="">
+      <div><small>O mais pedido</small><b>Pacote Noiva</b><span>com prova</span></div>
+    </div>
+    <div id="pecas">
+      <img class="peca" data-p="esmalte"  src="img/esmalte.webp" alt="">
+      <img class="peca" data-p="oleo"     src="img/oleo.webp" alt="">
+      <img class="peca" data-p="pente"    src="img/pente.webp" alt="">
+      <img class="peca" data-p="tesoura"  src="img/tesoura.webp" alt="">
+      <img class="peca" data-p="escova"   src="img/escova.webp" alt="">
+      <img class="peca" data-p="pincel"   src="img/pincel.webp" alt="">
+      <img class="peca" data-p="batom"    src="img/batom.webp" alt="">
+      <img class="peca" data-p="petala"   src="img/petala.webp" alt="">
+      <img class="peca heroi" data-p="secador" src="img/secador.webp" alt="Secador de cabelo">
+      <img class="peca" data-p="mecha"    src="img/mecha.webp" alt="">
+    </div>
+    <div id="frase"><div class="pre">Magna Hair</div><h2>Cabelo. Unhas.<br>Autoestima.</h2></div>
+    <div class="rolar" id="rolar">Role<i></i></div>
+  </div>
+</div>
+
+<section class="bloco" id="servicos">
+  <div class="titulo surge"><div class="pre">O que fazemos</div><h2>Serviços</h2><div class="linha"></div></div>
+  <div class="servicos">
+    <div class="serv surge"><h3>Corte + Escova</h3><p>Lavagem, corte pensado no seu rosto e escova modelada.</p><div class="preco">R$ 120</div></div>
+    <div class="serv surge"><h3>Mechas e Loiros</h3><p>Luzes, morena iluminada e matização com cuidado com o fio.</p><div class="preco">a partir de R$ 350</div></div>
+    <div class="serv surge"><h3>Unhas</h3><p>Manicure, pedicure, esmaltação em gel e spa dos pés.</p><div class="preco">a partir de R$ 45</div></div>
+    <div class="serv surge"><h3>Pacote Noiva</h3><p>Cabelo, maquiagem e prova antes do grande dia. Tudo combinado com calma, sem correria.</p><div class="preco">sob consulta <small>o mais pedido</small></div></div>
+  </div>
+</section>
+
+<div class="faixa"><div id="faixa">CABELO <em>✦</em> COR <em>✦</em> UNHAS <em>✦</em> MAKE <em>✦</em> CABELO <em>✦</em> COR <em>✦</em> UNHAS <em>✦</em> MAKE <em>✦</em></div></div>
+
+<section class="bloco" id="casa">
+  <div class="dupla">
+    <div class="foto surge"><img src="img/casa.webp" alt="Interior do Magna Hair com espelhos e cadeiras" data-paralaxe></div>
+    <div class="surge">
+      <div class="pre">O salão</div>
+      <h2>Um tempo só<br>pra você.</h2>
+      <p>Luz suave, espelhos grandes e um ambiente pensado para você relaxar. O Magna Hair é para quem quer sair se sentindo linda, sem pressa e sem fila.</p>
+      <p>Atendimento com hora marcada e profissionais que conhecem o seu cabelo.</p>
+      <div class="numeros">
+        <div><b data-conta="20">0</b><span>anos</span></div>
+        <div><b data-conta="6">0</b><span>profissionais</span></div>
+        <div><b data-conta="9800">0</b><span>clientes atendidas</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloco agenda" id="agendar">
+  <div class="surge">
+    <div class="pre">Hora marcada</div>
+    <h2>Bora se cuidar?</h2>
+    <p>Escolha o serviço e o horário pelo WhatsApp. A gente confirma em minutos.</p>
+    <a class="bt cheio" href="https://wa.me/5516997179312?text=Oi%2C%20vi%20o%20site%20e%20queria%20agendar" target="_blank">Agendar pelo WhatsApp</a>
+  </div>
+  <div class="info surge">
+    <div><h4>Endereço</h4><p>Av. Carlos Consoni, 811<br>Jardim Canadá, Ribeirão Preto</p></div>
+    <div><h4>Horário</h4><p>Ter a Sex · 9h às 20h<br>Sáb · 8h às 18h</p></div>
+    <div><h4>Contato</h4><p>(16) 99717-9312<br>@magna.hair</p></div>
+  </div>
+</section>
+
+<footer>Magna Hair · Demonstração de site com animação no scroll</footer>
+
+<script>
+(() => {
+  // cada peça: tamanho (fração do vmin), destino x/y (fração da tela), giro inicial/final, profundidade (0 longe, 1 perto)
+  const P = {
+    secador:  { t: .30, x: 0,    y: 0,    r0: 0,   r1: -8,   z: .5, heroi: 1 },
+    mecha:    { t: .38, x: .05,  y: -.24, r0: 0,   r1: 20,   z: 1 },
+    tesoura:  { t: .34, x: -.34, y: -.27, r0: 20,  r1: -95,  z: .7 },
+    pente:    { t: .32, x: .33,  y: -.28, r0: -10, r1: 70,   z: .6 },
+    escova:   { t: .36, x: -.31, y: .27,  r0: 0,   r1: -55,  z: .8 },
+    pincel:   { t: .34, x: .35,  y: .25,  r0: 10,  r1: 35,   z: .75 },
+    esmalte:  { t: .20, x: -.13, y: -.36, r0: -15, r1: 30,   z: .2 },
+    oleo:     { t: .20, x: .16,  y: .37,  r0: 10,  r1: -40,  z: .25 },
+    batom:    { t: .20, x: -.45, y: .02,  r0: 0,   r1: -60,  z: .35 },
+    petala:   { t: .16, x: .46,  y: -.04, r0: 0,   r1: 80,   z: .3 },
+  };
+  const hero = document.getElementById('hero'), esq = document.getElementById('lado-esq'),
+        cartao = document.getElementById('cartao'), frase = document.getElementById('frase'),
+        rolar = document.getElementById('rolar'), topo = document.getElementById('topo');
+  const pecas = [...document.querySelectorAll('.peca')].map(el => ({ el, ...P[el.dataset.p] }));
+  const suave = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;   // entra e sai macio
+  const sai = t => 1 - Math.pow(1 - t, 3);
+  const lim = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  let alvo = 0, atual = 0, tempo = 0;
+
+  function alvoScroll() {
+    const total = hero.offsetHeight - innerHeight;
+    alvo = lim(-hero.getBoundingClientRect().top / total);
+  }
+  function quadro(ms) {
+    tempo = ms / 1000;
+    atual += (alvo - atual) * .09;                      // scroll amanteigado
+    const p = atual, W = innerWidth, H = innerHeight, vm = Math.min(W, H);
+    const celular = W < 760;
+    const ex = sai(lim(p / .55));                       // 0 → 1: explode
+    const voo = suave(lim((p - .45) / .55));            // 0 → 1: voa pra câmera
+
+    pecas.forEach((c, k) => {
+      const tam = c.t * vm * (celular ? 1.25 : 1);
+      c.el.style.width = tam + 'px';
+      const bob = Math.sin(tempo * 1.2 + k) * 6 * (1 - ex);          // flutua parado
+      let x, y, s, r, o = 1, blur = 0;
+      if (c.heroi) {
+        x = (celular ? 0 : 0); y = celular ? H * .12 : 0;
+        s = 1 + ex * .15 + voo * 1.6; r = c.r0 + (c.r1 - c.r0) * ex + Math.sin(tempo * .8) * 2 * (1 - ex);
+        o = 1 - lim((voo - .2) / .35); blur = voo * 10;
+      } else {
+        const escTela = celular ? 1.1 : 1;
+        const fx = c.x * W * escTela * (1 + voo * (1.2 + c.z)), fy = c.y * H * (1 + voo * (1.2 + c.z));
+        x = fx * ex; y = fy * ex + (celular ? H * .12 * (1 - ex) : 0);
+        s = (.15 + .85 * ex) * (1 + voo * (1.5 + c.z * 2.5));
+        r = c.r0 + (c.r1 - c.r0) * (ex * .7 + voo * .3) + Math.sin(tempo + k) * 4 * ex;
+        o = ex < .02 ? 0 : lim(ex * 3) * (1 - lim((voo - .55 + (1 - c.z) * .2) / .35));
+        blur = (1 - c.z) * 3 * ex + voo * c.z * 10;
+      }
+      c.el.style.opacity = o;
+      c.el.style.transform = `translate(calc(-50% + ${x}px), calc(-50% + ${y + bob}px)) scale(${s}) rotate(${r}deg)`;
+      c.el.style.filter = `blur(${blur.toFixed(1)}px) drop-shadow(0 25px 35px rgba(0,0,0,.55))`;
+      c.el.style.zIndex = c.heroi ? 3 : Math.round(c.z * 10);
+    });
+
+    const fora = sai(lim(p / .25));
+    esq.style.opacity = 1 - fora;
+    esq.style.transform = celular ? `translateY(${-fora * 60}px)` : `translate(${-fora * 120}px, -45%)`;
+    cartao.style.opacity = 1 - fora;
+    cartao.style.transform = `translate(${fora * 120}px, -40%)`;
+    rolar.style.opacity = 1 - lim(p * 12);
+
+    const fr = lim((p - .5) / .25);
+    frase.style.opacity = fr;
+    frase.style.transform = `scale(${1.25 - .25 * sai(fr)})`;
+    topo.classList.toggle('solido', scrollY > 40);
+    requestAnimationFrame(quadro);
+  }
+  addEventListener('scroll', alvoScroll, { passive: true });
+  addEventListener('resize', alvoScroll);
+  alvoScroll(); requestAnimationFrame(quadro);
+
+  // efeitos das seções de baixo
+  const faixa = document.getElementById('faixa'), par = document.querySelector('[data-paralaxe]');
+  addEventListener('scroll', () => {
+    faixa.style.transform = `translateX(${-(scrollY * .35) % (faixa.scrollWidth / 2)}px)`;
+    const r = par.parentElement.getBoundingClientRect();
+    par.style.transform = `translateY(${(r.top + r.height / 2 - innerHeight / 2) * -.12}px)`;
+  }, { passive: true });
+  const obs = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add('visto'); obs.unobserve(e.target);
+    e.target.querySelectorAll('[data-conta]').forEach(b => {
+      const fim = +b.dataset.conta, t0 = performance.now();
+      (function passo(t) { const q = Math.min(1, (t - t0) / 1600), v = Math.round(fim * (1 - Math.pow(1 - q, 3)));
+        b.textContent = v.toLocaleString('pt-BR'); if (q < 1) requestAnimationFrame(passo); })(t0);
+    });
+  }), { threshold: .2 });
+  document.querySelectorAll('.surge').forEach((el, k) => { el.style.transitionDelay = (k % 4) * .08 + 's'; obs.observe(el); });
+})();
+
+</script>
+</body>
+</html>
