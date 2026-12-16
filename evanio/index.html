@@ -212,7 +212,7 @@ background:radial-gradient(circle at 50% 40%,rgba(143,189,224,.18),transparent 7
 .ag #agOk.off{opacity:.35;pointer-events:none}
 </style>
 <script>
-(()=>{const S=['Corte masculino','Corte infantil','Pai e filho','Outro'],DS=['dom','seg','ter','qua','qui','sex','sáb'],st={};
+(()=>{const S=['Corte masculino','Corte infantil','Pai e filho','Barba','Outro'],DS=['dom','seg','ter','qua','qui','sex','sáb'],st={};
 const el=id=>document.getElementById(id);
 function bt(txt,sub,on){const b=document.createElement('button');b.type='button';b.className='op';b.innerHTML=txt+(sub?'<small>'+sub+'</small>':'');b.onclick=()=>{[...b.parentNode.children].forEach(x=>x.classList.remove('sel'));b.classList.add('sel');on();valida()};return b}
 S.forEach(s=>el('agServ').appendChild(bt(s,'',()=>st.serv=s)));
