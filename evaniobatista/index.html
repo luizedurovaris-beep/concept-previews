@@ -216,7 +216,7 @@
 const el=id=>document.getElementById(id);
 function bt(txt,sub,on){const b=document.createElement('button');b.type='button';b.className='op';b.innerHTML=txt+(sub?'<small>'+sub+'</small>':'');b.onclick=()=>{[...b.parentNode.children].forEach(x=>x.classList.remove('sel'));b.classList.add('sel');on();valida()};return b}
 S.forEach(s=>el('agServ').appendChild(bt(s,'',()=>st.serv=s)));
-const hoje=new Date();let n=0;for(let i=0;n<14&&i<30;i++){const d=new Date(hoje);d.setDate(hoje.getDate()+i);if(d.getDay()<2)continue;n++;
+const hoje=new Date();let n=0;for(let i=0;n<14&&i<30;i++){const d=new Date(hoje);d.setDate(hoje.getDate()+i);if(d.getDay()<2)continue;const md=(d.getMonth()+1)*100+d.getDate();if(md==1225||md==101)continue;n++;
  const dd=String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0');
  el('agDia').appendChild(bt(dd,i==0?'hoje':DS[d.getDay()],()=>{st.dia=dd+' ('+DS[d.getDay()]+')';st.hora=null;horas(d,i==0)}))}
 function horas(d,eHoje){const g=el('agHora');g.innerHTML='';const sab=d.getDay()==6;let m=sab?420:450;const fim=sab?990:1110;const agora=new Date().getHours()*60+new Date().getMinutes();
