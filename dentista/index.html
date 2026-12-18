@@ -1,0 +1,44 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Clínica Modelo · Ribeirão Preto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&display=swap" rel="stylesheet">
+<style>
+:root{--noite:#0d3138;--tinta:#12333a;--cinza:#56717a;--linha:#d3e1e0;--agua:#0b7f86;--claro:#eef6f4;--gengiva:#f0927d}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font:17px/1.55 "Bricolage Grotesque","Segoe UI",sans-serif;color:var(--tinta);background:var(--claro)}
+header{position:fixed;inset:0 0 auto;z-index:9;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px clamp(16px,5vw,56px);color:#fff;background:var(--noite)}
+header b{font-size:1.05rem;line-height:1.2}.bt{display:inline-block;flex:none;padding:11px 20px;border-radius:12px;background:var(--gengiva);color:#2b120c;font-weight:700;text-decoration:none}
+#hero{height:420vh;background:var(--noite);color:#fff}.palco{position:sticky;top:0;height:100svh;overflow:hidden}#c3d{position:absolute;inset:0;width:100%;height:100%}
+.et{position:absolute;z-index:2;left:0;right:0;top:0;padding:88px 20px 0;opacity:0;pointer-events:none}.et h1,.et h2{font-size:clamp(2.1rem,8.6vw,4.6rem);line-height:1.02;letter-spacing:-.035em;text-wrap:balance}
+.et p{margin-top:12px;max-width:34ch;color:#c4dcdc;font-size:1.06rem}#e0{opacity:1}.et .bt{margin-top:18px;pointer-events:auto}
+.bloco{max-width:1120px;margin:auto;padding:84px clamp(18px,5vw,40px)}.t{font-size:clamp(1.9rem,6vw,3rem);line-height:1.05;letter-spacing:-.03em;text-wrap:balance}
+.lista{margin-top:30px;border-top:1.5px solid var(--linha)}.lista div{display:grid;gap:4px;padding:20px 0;border-bottom:1.5px solid var(--linha)}.lista b{font-size:1.3rem}.lista span{color:var(--cinza);max-width:56ch}
+#agendar{display:grid;gap:30px}section{scroll-margin-top:50px}.cartao{background:#fff;border-radius:20px;padding:clamp(20px,5vw,40px)}.cartao>form>p:first-of-type{color:var(--cinza);margin-top:8px}.demo{color:var(--cinza);margin-top:14px;max-width:44ch}
+h3{font-size:1rem;margin:24px 0 10px}.ops{display:flex;flex-wrap:wrap;gap:8px}.dias{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px}.dias button{flex:0 0 72px}.cartao{min-width:0}
+button{font:inherit;color:inherit;background:#fff;border:1.5px solid var(--linha);border-radius:12px;padding:9px 14px;min-height:46px;cursor:pointer}button small{display:block;color:var(--cinza);font-size:.8rem}button:hover{border-color:var(--agua)}
+button[aria-pressed=true]{background:var(--agua);border-color:var(--agua);color:#fff}button[aria-pressed=true] small{color:#fff}:focus-visible{outline:3px solid var(--gengiva);outline-offset:2px}
+label{display:block;margin-top:14px;font-weight:600}input{font:inherit;width:100%;padding:12px;margin-top:5px;border:1.5px solid var(--linha);border-radius:12px}.x{position:absolute;left:-9999px;width:1px}
+#ok{width:100%;margin-top:22px;background:var(--noite);color:#fff;border-color:var(--noite);font-weight:600}#ok:disabled{opacity:.4;cursor:default}#msg{margin-top:14px;min-height:1.5em}#msg.erro{color:#a33a1c;font-weight:600}.dica{color:var(--cinza)}
+#feito{text-align:center;padding:24px 0}#feito strong{display:block;font-size:1.35rem;margin:10px 0}#feito button{margin-top:18px}
+footer{background:var(--noite);color:#c4dcdc;padding:44px clamp(18px,5vw,56px)}footer b{color:#fff;font-size:1.3rem;display:block}footer small{display:block;margin-top:22px}
+@media(min-width:860px){.et{top:50%;transform:translateY(-50%);padding:0 0 0 clamp(40px,6vw,96px);max-width:54vw}.lista div{grid-template-columns:1fr 1.6fr}#agendar{grid-template-columns:.8fr 1.2fr;align-items:start}#agendar>div:first-child{position:sticky;top:110px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#hero{height:100svh}}
+</style>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script></head><body>
+<header><b>Clínica Modelo</b><a class="bt" href="#agendar">Agendar</a></header>
+<section id="hero"><div class="palco"><canvas id="c3d" aria-hidden="true"></canvas>
+<div class="et" id="e0"><h1>Entenda seu tratamento antes de começar.</h1><p>Role a tela e veja um implante por dentro.</p></div>
+<div class="et" id="e1"><h2>São três peças.</h2><p>O parafuso de titânio fica no lugar da raiz. O pilar faz a ligação. A coroa é o dente que aparece.</p></div>
+<div class="et" id="e2"><h2>Cada uma no seu lugar.</h2><p>Na avaliação, o dentista explica o que serve para o seu caso.</p><a class="bt" href="#agendar">Ver horários livres</a></div></div></section>
+<section class="bloco"><h2 class="t">O que você encontra aqui</h2><div class="lista">
+<div><b>Avaliação</b><span>Conversa, exame e um plano explicado com calma.</span></div><div><b>Limpeza</b><span>Remoção de placa e tártaro e orientação para o dia a dia.</span></div>
+<div><b>Aparelho</b><span>Acompanhamento de aparelho fixo ou alinhadores.</span></div><div><b>Implante</b><span>Planejamento para repor um ou mais dentes.</span></div></div></section>
+<section class="bloco" id="agendar"><div><h2 class="t">Escolha o horário e pronto.</h2><p class="demo">Horário marcado por outra pessoa some da lista na hora.</p><p class="demo"><b>Esta é uma demonstração:</b> pode marcar à vontade, nenhuma consulta real é criada.</p></div><div class="cartao"><form id="f"><h2 class="t">Agende sua consulta</h2><p>Você só vê os horários que estão livres agora.</p>
+<h3>O que você precisa?</h3><div class="ops" id="serv"></div>
+<h3>Dia</h3><div class="ops dias" id="dia"></div>
+<h3>Horário</h3><div class="ops" id="hora" aria-live="polite"><span class="dica">Escolha o serviço e o dia.</span></div>
+<label>Seu nome<input id="nome" autocomplete="name" maxlength="80"></label>
+<label>WhatsApp com DDD<input id="fone" type="tel" inputmode="tel" autocomplete="tel-national" maxlength="20" placeholder="(16) 99999-9999"></label>
+<input class="x" id="empresa" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button id="ok" disabled>Confirmar horário</button><p id="msg" role="status"></p></form>
+<div id="feito" hidden tabindex="-1"></div></div></section>
+<footer><b>Clínica Modelo</b>Ribeirão Preto, SP<small>Demonstração de site.</small></footer>
+<script src="agenda_regras.js"></script><script src="demo_agenda.js"></script><script src="agenda.js"></script><script type="module" src="cena.js"></script></body></html>
